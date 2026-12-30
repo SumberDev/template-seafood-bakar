@@ -1,0 +1,749 @@
+{
+	"brand": {
+		"name": "Cak Rohim Grilled Seafood",
+		"short": "Cak Rohim",
+		"type": "Grilled seafood"
+	},
+	"meta": {
+		"title": "Cak Rohim Grilled Seafood, Kenjeran Surabaya: Weighed in Front of You",
+		"description": "Coconut-charcoal grilled seafood in Kenjeran, Surabaya. Pick your fish on the ice, weighed in front of you, priced per 100 g. Open 10:00 to 23:00, group bookings welcome."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Indonesian",
+		"id": "Indonesian",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"openMenu": "Open menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"board": "Order Board",
+		"stock": "Fresh Display",
+		"orders": "Orders & Weighing",
+		"suppliers": "Fishermen Suppliers",
+		"reservations": "Reservations",
+		"reports": "Waste & Revenue"
+	},
+	"navbar": {
+		"logout": "Sign out"
+	},
+	"shell": {
+		"branch": "Branch",
+		"branches": {
+			"kenjeran": "Kenjeran (main)",
+			"rungkut": "Rungkut",
+			"gresik": "Gresik"
+		},
+		"search": "Find a page",
+		"noMatch": "No match",
+		"user": "Cak Rohim",
+		"role": "Owner, Kenjeran branch",
+		"site": "View website",
+		"shift": "Evening shift, 19:20",
+		"newOrder": "New order",
+		"newOrderShort": "Order"
+	},
+	"action": {
+		"add": "Add",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"save": "Save",
+		"confirmDelete": "Delete this entry?",
+		"deleteText": "{name} will be removed from the list."
+	},
+	"toast": {
+		"added": "New entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"minPassword": "At least {min} characters.",
+		"number": "Enter a valid number.",
+		"agree": "Please accept first."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"businessName": "Branch name"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "Nothing matches.",
+		"showing": "Showing {from} to {to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pages",
+		"actions": "Actions"
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "This page does not exist or has moved, like a fish that sold out.",
+		"home": "Back to the website"
+	},
+	"cat": {
+		"ikan": "Fish",
+		"udang": "Prawn",
+		"cumi": "Squid",
+		"kepiting": "Crab & lobster",
+		"kerang": "Shellfish"
+	},
+	"method": {
+		"bakar-kecap": "Soy glaze",
+		"saus-padang": "Padang sauce",
+		"asam-manis": "Sweet and sour",
+		"sambal-matah": "Matah salsa"
+	},
+	"pay": {
+		"qris": "QRIS",
+		"cash": "Cash",
+		"transfer": "Transfer",
+		"card": "Card"
+	},
+	"state": {
+		"fresh": "Fresh",
+		"good": "Good",
+		"sell-now": "Sell first",
+		"low": "Low"
+	},
+	"kind": {
+		"nelayan": "Fisher",
+		"pengepul": "Collector"
+	},
+	"sstatus": {
+		"lunas": "Paid",
+		"berjalan": "Running",
+		"jatuh-tempo": "Overdue"
+	},
+	"rstatus": {
+		"confirmed": "Confirmed",
+		"pending": "Pending",
+		"arrived": "Arrived",
+		"cancelled": "Cancelled"
+	},
+	"pack": {
+		"keluarga": "Family set",
+		"rombongan": "Group set",
+		"vip": "VIP gazebo",
+		"alacarte": "A la carte"
+	},
+	"chart": {
+		"days": [
+			"Mon",
+			"Tue",
+			"Wed",
+			"Thu",
+			"Fri",
+			"Sat",
+			"Sun"
+		]
+	},
+	"board": {
+		"title": "Kitchen queue",
+		"hint": "Drag cards between columns, or press Next",
+		"col": {
+			"masuk": "Received",
+			"dibakar": "On the grill",
+			"menunggu": "Ready to serve",
+			"selesai": "Done"
+		},
+		"empty": "Empty",
+		"advance": "Move {id} to the next column",
+		"advanceShort": "Next",
+		"moved": "{id} moved to {to}",
+		"method": "Cooking",
+		"pay": "Payment",
+		"total": "Total",
+		"unit": {
+			"orders": "orders",
+			"min": "min",
+			"hour": "h"
+		},
+		"tile": {
+			"inflow": "Orders per hour",
+			"inflowAlt": "Bars of orders received per hour, from 10:00 to 22:00",
+			"peak": "peak at {h}",
+			"wait": "Wait time",
+			"waitAlt": "Line of average wait per hour",
+			"waitDelta": "+4 min vs yesterday",
+			"done": "Done vs target",
+			"doneAlt": "Ring of orders done against today target",
+			"target": "target {n}",
+			"value": "Sales value",
+			"valueAlt": "Line of sales value per hour",
+			"valueDelta": "+12% vs last Tuesday"
+		}
+	},
+	"week": {
+		"revenue": "7-day revenue by group",
+		"revenueAlt": "Stacked bars of daily revenue by seafood group",
+		"revenueDelta": "+8% vs last week",
+		"pay": "Payment",
+		"payAlt": "Donut of payment methods",
+		"busy": "Busy hours",
+		"busyAlt": "Heatmap of orders by weekday and hour",
+		"less": "quiet",
+		"more": "busy",
+		"top": "Best sellers (kg)",
+		"topAlt": "Ranking of best selling seafood in kilograms",
+		"compare": "14-day revenue",
+		"compareAlt": "Area of 14-day revenue against the previous 14 days",
+		"compareDelta": "+11%",
+		"now": "Last 14 days",
+		"prev": "Previous 14 days",
+		"fresh": "Display freshness",
+		"freshAlt": "Number of seafood types by freshness"
+	},
+	"stock": {
+		"meta": "{n} types on the ice display",
+		"add": "Add stock",
+		"filter": "Freshness",
+		"filterAll": "All freshness",
+		"col": {
+			"tag": "Tag",
+			"name": "Type",
+			"cat": "Group",
+			"kg": "Stock (kg)",
+			"ons": "Price/100 g",
+			"hours": "Since arrival",
+			"state": "Freshness",
+			"supplier": "Supplier"
+		},
+		"tile": {
+			"kg": "Stock by group",
+			"kgAlt": "Bars of stock in kilograms by group",
+			"fresh": "Fresh and good",
+			"freshAlt": "Ring of types that are fresh or good",
+			"sellNow": "{n} to sell first",
+			"low": "{n} types low",
+			"value": "Stock value",
+			"valueAlt": "Line of stock value per type"
+		}
+	},
+	"orders": {
+		"meta": "{n} orders today",
+		"add": "New order",
+		"filter": "Status",
+		"filterAll": "All statuses",
+		"col": {
+			"id": "No.",
+			"customer": "Customer",
+			"table": "Table",
+			"items": "Items",
+			"grams": "Weight",
+			"method": "Cooking",
+			"total": "Total",
+			"status": "Status"
+		},
+		"field": {
+			"fish": "Seafood",
+			"weight": "Weight (grams)"
+		},
+		"tile": {
+			"status": "Order status",
+			"statusAlt": "Bars of orders per status",
+			"method": "Cooking style",
+			"methodAlt": "Ranking of cooking styles ordered",
+			"value": "Order value",
+			"valueAlt": "Line of value per order"
+		}
+	},
+	"sup": {
+		"meta": "{n} fishers and collectors",
+		"add": "Add supplier",
+		"filter": "Debt status",
+		"filterAll": "All statuses",
+		"noDebt": "Paid",
+		"col": {
+			"name": "Name",
+			"kind": "Type",
+			"main": "Main catch",
+			"buy": "Buy/kg",
+			"next": "Next delivery",
+			"debt": "Debt",
+			"status": "Status",
+			"port": "Port",
+			"phone": "Phone"
+		},
+		"tile": {
+			"debt": "Owed to suppliers",
+			"late": "{n} overdue",
+			"debtAlt": "Bars of the largest debts per supplier",
+			"next": "Deliveries, next 6 days",
+			"nextAlt": "Bars of deliveries per day",
+			"dayShort": "D+{n}",
+			"paid": "Suppliers paid up",
+			"of": "of {n} suppliers",
+			"paidAlt": "Ring of suppliers fully paid"
+		}
+	},
+	"res": {
+		"meta": "{n} bookings, next 10 days",
+		"add": "New booking",
+		"filter": "Status",
+		"filterAll": "All statuses",
+		"noDp": "None yet",
+		"col": {
+			"name": "Guest",
+			"at": "Schedule",
+			"pax": "Guests",
+			"pack": "Package",
+			"table": "Table",
+			"dp": "Deposit",
+			"status": "Status",
+			"phone": "WhatsApp"
+		},
+		"field": {
+			"date": "Date",
+			"time": "Arrival time"
+		},
+		"tile": {
+			"guests": "Guests per day",
+			"days": "10 days",
+			"guestsAlt": "Bars of guests per day",
+			"confirmed": "Confirmed",
+			"confirmedAlt": "Ring of confirmed bookings",
+			"pending": "{n} awaiting confirmation",
+			"dp": "Deposits received",
+			"dpAlt": "Line of deposit per booking"
+		}
+	},
+	"rep": {
+		"meta": "December 2026, all branches",
+		"add": "Log waste",
+		"filter": "Group",
+		"filterAll": "All groups",
+		"field": {
+			"species": "Seafood type"
+		},
+		"col": {
+			"name": "Type",
+			"cat": "Group",
+			"sold": "Sold",
+			"waste": "Waste",
+			"wastePct": "Waste %",
+			"revenue": "Revenue",
+			"margin": "Margin"
+		},
+		"tile": {
+			"revenue": "Daily revenue",
+			"revenueDelta": "+11% vs previous 14 days",
+			"revenueAlt": "Area of daily revenue over 14 days against the previous period",
+			"waste": "Waste discarded",
+			"wasteAlt": "Ring of waste share of total received",
+			"marginAlt": "Three species with the highest waste"
+		}
+	},
+	"auth": {
+		"tag": "Admin panel",
+		"demo": "Demo page: nothing is sent to a server.",
+		"back": "Back to the website",
+		"login": {
+			"title": "Kitchen sign in",
+			"subtitle": "For the owner and staff. Guests only need the website.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Open the panel",
+			"noAccount": "New staff?",
+			"register": "Register staff account",
+			"success": "Signed in."
+		},
+		"register": {
+			"title": "Staff sign up",
+			"subtitle": "Create your account, then the owner activates it in the panel.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I use this panel for business purposes only.",
+			"submit": "Create account",
+			"haveAccount": "Have an account?",
+			"login": "Sign in",
+			"success": "Account created, waiting for owner approval."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "Enter your staff email. A reset link will be sent there.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link has been sent."
+		}
+	},
+	"landing": {
+		"nav": {
+			"items": [
+				{
+					"label": "Catch",
+					"href": "#tangkapan"
+				},
+				{
+					"label": "Prices",
+					"href": "#harga"
+				},
+				{
+					"label": "Story",
+					"href": "#cerita"
+				},
+				{
+					"label": "Reviews",
+					"href": "#ulasan"
+				},
+				{
+					"label": "Book",
+					"href": "#reservasi"
+				},
+				{
+					"label": "FAQ",
+					"href": "#tanya"
+				},
+				{
+					"label": "Find us",
+					"href": "#lokasi"
+				}
+			],
+			"staff": "Staff sign in",
+			"book": "Book"
+		},
+		"hero": {
+			"kicker": "Open 10:00 to 23:00 · Jl. Kenjeran, Surabaya",
+			"coord": "TAG 017 · 7.25° S · 112.79° E",
+			"l1": "Grilled",
+			"l2": "seafood",
+			"l3": "Cak Rohim.",
+			"lead": "Pick your fish on the ice, we weigh it in front of you, then grill it over coconut-shell charcoal. Kenjeran, Surabaya, since 2011.",
+			"cta": "Book a table",
+			"cta2": "See prices per 100 g",
+			"sceneAlt": "Steel table seen from above: a tray of ice with a red snapper and a paper catch tag"
+		},
+		"catch": {
+			"tag": "TAG 01 · Today's catch",
+			"note": "From boat to ice, from ice to embers",
+			"title": "What reached the ice this morning.",
+			"items": [
+				{
+					"tag": "TAG 017 · KENJERAN · 04:50",
+					"name": "Red snapper, soy glaze",
+					"price": "Rp 13,500 / 100 g",
+					"note": "One fish, 600 to 900 grams. Dry skin outside, moist white flesh inside.",
+					"alt": "Two grilled snappers on an oval steel platter"
+				},
+				{
+					"tag": "TAG 022 · BRONDONG · 05:30",
+					"name": "Mud crab, Padang sauce",
+					"price": "Rp 28,000 / 100 g",
+					"note": "The shell is split and the sauce is cooked per portion, never from a big pot.",
+					"alt": "Padang-sauce crab with sliced spring onion"
+				},
+				{
+					"tag": "TAG 009 · KAMAL · 04:10",
+					"name": "Prawns and octopus on ice",
+					"price": "Rp 11,000 to 14,000 / 100 g",
+					"note": "Kept on shaved ice until you pick.",
+					"alt": "Prawns, octopus and fish arranged on shaved ice"
+				},
+				{
+					"tag": "TAG 031 · GRESIK · 05:10",
+					"name": "Grilled squid, matah salsa",
+					"price": "Rp 11,000 / 100 g",
+					"note": "Grilled briefly so it stays tender.",
+					"alt": "Two charcoal-striped grilled squid pieces on a white plate"
+				},
+				{
+					"tag": "TAG 003 · PASURUAN · TWICE A WEEK",
+					"name": "Spiny lobster, butter grill",
+					"price": "Rp 48,000 / 100 g",
+					"note": "Arrives Thursday and Saturday. When it is gone, it is gone.",
+					"alt": "Cheese-baked lobster on a white tray"
+				}
+			],
+			"sideTag": "Not a fish person?",
+			"sideText": "There is rujak-glazed chicken, grilled tofu and tempeh, and warm rice. Kids get fish with the bones taken out."
+		},
+		"price": {
+			"tag": "TAG 02 · Price per 100 g",
+			"title": "One ons, one hundred grams.",
+			"lead": "Prices are per 100 g. The weight is read out loud at the scale and written on the tag, so the bill matches what you saw.",
+			"tabsLabel": "Menu group",
+			"tabs": [
+				{
+					"id": "ikan",
+					"label": "Fish"
+				},
+				{
+					"id": "udang",
+					"label": "Prawn & squid"
+				},
+				{
+					"id": "kepiting",
+					"label": "Crab & lobster"
+				},
+				{
+					"id": "kerang",
+					"label": "Shellfish"
+				},
+				{
+					"id": "sides",
+					"label": "Rice & drinks"
+				}
+			],
+			"perOns": "/100 g",
+			"free": "Free",
+			"included": "Included",
+			"methodsTitle": "How we cook it",
+			"methods": [
+				{
+					"name": "Soy glaze",
+					"desc": "Sweet soy, garlic and a little lime. Not spicy."
+				},
+				{
+					"name": "Padang sauce",
+					"desc": "Ground red chili, tomato and ginger. Cooked per portion."
+				},
+				{
+					"name": "Sweet and sour",
+					"desc": "Pineapple, bell pepper and house tomato sauce."
+				},
+				{
+					"name": "Matah salsa",
+					"desc": "Lemongrass, shallot and raw bird's eye chili under hot oil."
+				}
+			],
+			"sides": [
+				{
+					"name": "Steamed rice",
+					"price": 6000
+				},
+				{
+					"name": "Raw greens with shrimp-paste sambal",
+					"price": 5000
+				},
+				{
+					"name": "Grilled tofu and tempeh",
+					"price": 8000
+				},
+				{
+					"name": "Water spinach with belacan",
+					"price": 14000
+				},
+				{
+					"name": "Iced orange",
+					"price": 8000
+				},
+				{
+					"name": "Young coconut ice",
+					"price": 14000
+				},
+				{
+					"name": "Warm plain tea",
+					"price": 0
+				}
+			]
+		},
+		"calc": {
+			"tag": "Estimate your plate",
+			"fish": "Pick seafood",
+			"method": "Cooking style",
+			"weight": "Estimated weight",
+			"fishCost": "Seafood",
+			"fee": "Sauce and cooking",
+			"total": "Estimate",
+			"note": "The final figure follows the scale at the ice display."
+		},
+		"story": {
+			"tag": "TAG 03 · The embers",
+			"title": "Why we weigh your fish in front of you.",
+			"p1": "What you pay for is the weight, so the number has to be visible. The fish goes on the hanging scale, the number is read out, then written on a tag we tuck into the gill. The tag follows it to the kitchen and to your table, so your fish never gets mixed up with the next table's.",
+			"p2": "We light the coconut-shell charcoal at nine in the morning. The embers are used at eleven, once the flames are gone and only the red is left. Fish grilled over that heat gets dry skin and stays moist inside.",
+			"scaleAlt": "A hanging scale pointing at {g} grams",
+			"crewTitle": "Who tends the embers",
+			"crew": [
+				{
+					"name": "Cak Rohim",
+					"role": "Owner and head of the embers",
+					"since": "since 2011"
+				},
+				{
+					"name": "Mbak Wulan",
+					"role": "Scale and cashier",
+					"since": "since 2016"
+				},
+				{
+					"name": "Pak Darto",
+					"role": "Padang and sweet-sour sauces",
+					"since": "since 2013"
+				},
+				{
+					"name": "Mas Teguh",
+					"role": "Sorting fish at the ice display",
+					"since": "since 2020"
+				}
+			],
+			"photoAlt": "Skipjack tuna lined up on a wooden board",
+			"photoTag": "TAG 031 · KENJERAN · 04:50",
+			"photoCap": "The tuna came off the boat at ten to five. By lunch it is on the ice."
+		},
+		"reviews": {
+			"tag": "TAG 04 · From people who ate",
+			"title": "Customer reviews",
+			"prev": "Previous review",
+			"next": "Next review",
+			"photoAlt": "Padang-sauce crab on a patterned ceramic plate",
+			"items": [
+				{
+					"quote": "They weighed the fish in front of my son, and he asked to write the number down himself. The snapper was not dry inside.",
+					"who": "Bu Retno W.",
+					"where": "table 12, Saturday night"
+				},
+				{
+					"quote": "We brought 22 people from the office. The floor seating was ready and the crabs came together, not one by one until the last person ate cold food.",
+					"who": "Pak Anton S.",
+					"where": "office group, Thursday lunch"
+				},
+				{
+					"quote": "The Padang sauce is honestly spicy and does not hide the crab. The young coconut ice comes in its shell, cold to the last sip.",
+					"who": "Mbak Dinda P.",
+					"where": "table 7, Friday night"
+				},
+				{
+					"quote": "We came at five and the fish still had ice dew on it. By six we were eating. I took home a bag of squid for tomorrow.",
+					"who": "Pak Yusuf A.",
+					"where": "table 3, Sunday afternoon"
+				},
+				{
+					"quote": "Parking fits but Saturday night is full. Book first, do not gamble. Once you have a table, everything runs smoothly.",
+					"who": "Santoso family",
+					"where": "gazebo V1, Saturday night"
+				}
+			]
+		},
+		"reserve": {
+			"tag": "TAG 05 · Reservations",
+			"title": "Group tables, eight to forty people.",
+			"lead": "Three floor-seating areas and a VIP gazebo. Fill in this form and we confirm on WhatsApp within an hour during opening hours.",
+			"hint": "Move your cursor across this panel, the trail glows like embers.",
+			"name": "Name",
+			"phone": "WhatsApp number",
+			"phoneHint": "0812 xxxx xxxx",
+			"pax": "Guests",
+			"date": "Date",
+			"time": "Arrival time",
+			"pack": "Package",
+			"packs": [
+				{
+					"value": "keluarga",
+					"label": "Family set (4 to 8 guests)"
+				},
+				{
+					"value": "rombongan",
+					"label": "Group set (14 guests or more)"
+				},
+				{
+					"value": "vip",
+					"label": "VIP gazebo (6 to 12 guests)"
+				},
+				{
+					"value": "alacarte",
+					"label": "Order as you like, a la carte"
+				}
+			],
+			"note": "Notes (allergies, high chair, birthday cake)",
+			"submit": "Send booking",
+			"demo": "This is a demo: no message is sent.",
+			"err": {
+				"name": "Enter the name.",
+				"phone": "Check the WhatsApp number, for example 0812 3456 7890.",
+				"date": "Pick the arrival date.",
+				"pax": "Guests must be between 1 and 60."
+			},
+			"toast": "Demo booking recorded.",
+			"okTitle": "Booking recorded",
+			"okText": "Thank you, {name}. A table for {pax} on {date} at {time} is noted. On a live site, the confirmation arrives on WhatsApp."
+		},
+		"faq": {
+			"tag": "TAG 06 · Questions",
+			"title": "Asked most often at the table.",
+			"items": [
+				{
+					"q": "Why is it priced per 100 g?",
+					"a": "Because every fish weighs differently. Per 100 g is fairer: a small fish does not cost as much as a big one. The final price is written on the tag before the fish touches the embers."
+				},
+				{
+					"q": "Can I pick my own fish?",
+					"a": "Yes. The ice display opens at 10:00. Point at the fish, Mbak Wulan weighs it in front of you and reads out the weight."
+				},
+				{
+					"q": "How long is the wait?",
+					"a": "Grilled fish takes 25 to 35 minutes, crab about 20, prawns and squid 15. Saturday night can run longer, and we tell your table."
+				},
+				{
+					"q": "Do you take groups or events?",
+					"a": "Yes. We have three floor-seating areas and one VIP gazebo for 6 to 12 people. For groups above 14 we ask a deposit of Rp 25,000 per person."
+				},
+				{
+					"q": "What if someone is allergic to shellfish or prawns?",
+					"a": "Tell us before the fish is grilled. Your order goes on a grate that is cleaned first, and the sauces are made separately."
+				},
+				{
+					"q": "Can I get it to go?",
+					"a": "Yes, packed hot. Soy-glaze fish is best within an hour. Padang sauce travels home better."
+				}
+			]
+		},
+		"where": {
+			"tag": "TAG 07 · Location",
+			"title": "Follow the charcoal smell on Jl. Kenjeran.",
+			"address": "Jl. Kenjeran No. 88, Bulak, Surabaya 60124",
+			"hoursTitle": "Opening hours",
+			"hours": [
+				{
+					"d": "Monday to Thursday",
+					"t": "10:00 to 22:00"
+				},
+				{
+					"d": "Friday to Sunday",
+					"t": "10:00 to 23:00"
+				},
+				{
+					"d": "Ice display opens",
+					"t": "10:00"
+				},
+				{
+					"d": "Embers ready",
+					"t": "11:00"
+				}
+			],
+			"parking": "Car parking holds 18 vehicles, motorbikes on the left side. On Saturday night, arrive before 18:30.",
+			"call": "Call",
+			"copy": "Copy address",
+			"copied": "Address copied.",
+			"mapAlt": "Simple map of Jl. Kenjeran with the restaurant near the shore"
+		},
+		"footer": {
+			"tagline": "Coconut-charcoal grilled seafood, since 2011.",
+			"visit": "Visit",
+			"social": "Instagram and TikTok: @cakrohim.bakar",
+			"open": "Hours",
+			"hours": "Mon to Thu 10:00 to 22:00 / Fri to Sun 10:00 to 23:00",
+			"credit": "Template by SumberDev"
+		}
+	},
+	"unit": {
+		"kg": "kg"
+	}
+}

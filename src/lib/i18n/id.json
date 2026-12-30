@@ -1,0 +1,749 @@
+{
+	"brand": {
+		"name": "Seafood Bakar Cak Rohim",
+		"short": "Cak Rohim",
+		"type": "Seafood bakar"
+	},
+	"meta": {
+		"title": "Seafood Bakar Cak Rohim, Kenjeran Surabaya: Ikan Ditimbang di Depan Anda",
+		"description": "Seafood bakar arang batok di Kenjeran, Surabaya. Pilih ikan di atas es, ditimbang di depan Anda, harga per ons. Buka 10.00 sampai 23.00, terima reservasi rombongan."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"openMenu": "Buka menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"board": "Papan Antrean",
+		"stock": "Etalase Segar",
+		"orders": "Pesanan & Timbang",
+		"suppliers": "Pemasok Nelayan",
+		"reservations": "Reservasi",
+		"reports": "Laporan Susut & Omzet"
+	},
+	"navbar": {
+		"logout": "Keluar"
+	},
+	"shell": {
+		"branch": "Cabang",
+		"branches": {
+			"kenjeran": "Kenjeran (utama)",
+			"rungkut": "Rungkut",
+			"gresik": "Gresik"
+		},
+		"search": "Cari menu",
+		"noMatch": "Menu tidak ditemukan",
+		"user": "Cak Rohim",
+		"role": "Pemilik, cabang Kenjeran",
+		"site": "Lihat website",
+		"shift": "Shift malam, 19.20",
+		"newOrder": "Pesanan baru",
+		"newOrderShort": "Pesan"
+	},
+	"action": {
+		"add": "Tambah",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"save": "Simpan",
+		"confirmDelete": "Hapus data ini?",
+		"deleteText": "{name} akan dihapus dari daftar."
+	},
+	"toast": {
+		"added": "Data baru ditambahkan.",
+		"updated": "Data diperbarui.",
+		"deleted": "Data dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"number": "Masukkan angka yang valid.",
+		"agree": "Centang persetujuan dulu."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"businessName": "Nama cabang"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from} sampai {to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman ini tidak ada atau sudah pindah, seperti ikan yang sudah habis.",
+		"home": "Ke website"
+	},
+	"cat": {
+		"ikan": "Ikan",
+		"udang": "Udang",
+		"cumi": "Cumi",
+		"kepiting": "Kepiting & lobster",
+		"kerang": "Kerang"
+	},
+	"method": {
+		"bakar-kecap": "Bakar kecap",
+		"saus-padang": "Saus padang",
+		"asam-manis": "Asam manis",
+		"sambal-matah": "Sambal matah"
+	},
+	"pay": {
+		"qris": "QRIS",
+		"cash": "Tunai",
+		"transfer": "Transfer",
+		"card": "Kartu"
+	},
+	"state": {
+		"fresh": "Segar",
+		"good": "Baik",
+		"sell-now": "Jual dulu",
+		"low": "Menipis"
+	},
+	"kind": {
+		"nelayan": "Nelayan",
+		"pengepul": "Pengepul"
+	},
+	"sstatus": {
+		"lunas": "Lunas",
+		"berjalan": "Berjalan",
+		"jatuh-tempo": "Jatuh tempo"
+	},
+	"rstatus": {
+		"confirmed": "Dikonfirmasi",
+		"pending": "Menunggu",
+		"arrived": "Sudah datang",
+		"cancelled": "Batal"
+	},
+	"pack": {
+		"keluarga": "Paket keluarga",
+		"rombongan": "Paket rombongan",
+		"vip": "Saung VIP",
+		"alacarte": "A la carte"
+	},
+	"chart": {
+		"days": [
+			"Sen",
+			"Sel",
+			"Rab",
+			"Kam",
+			"Jum",
+			"Sab",
+			"Min"
+		]
+	},
+	"board": {
+		"title": "Antrean dapur",
+		"hint": "Geser kartu antar kolom, atau tekan Lanjut",
+		"col": {
+			"masuk": "Masuk",
+			"dibakar": "Dibakar",
+			"menunggu": "Siap antar",
+			"selesai": "Selesai"
+		},
+		"empty": "Kosong",
+		"advance": "Pindahkan {id} ke kolom berikutnya",
+		"advanceShort": "Lanjut",
+		"moved": "{id} dipindah ke {to}",
+		"method": "Cara masak",
+		"pay": "Bayar",
+		"total": "Total",
+		"unit": {
+			"orders": "pesanan",
+			"min": "mnt",
+			"hour": "jam"
+		},
+		"tile": {
+			"inflow": "Masuk per jam",
+			"inflowAlt": "Batang jumlah pesanan masuk per jam, dari 10.00 sampai 22.00",
+			"peak": "puncak jam {h}",
+			"wait": "Waktu tunggu",
+			"waitAlt": "Garis rata-rata waktu tunggu per jam",
+			"waitDelta": "+4 mnt vs kemarin",
+			"done": "Selesai vs target",
+			"doneAlt": "Cincin pesanan selesai terhadap target hari ini",
+			"target": "target {n}",
+			"value": "Nilai transaksi",
+			"valueAlt": "Garis nilai transaksi per jam",
+			"valueDelta": "+12% vs Selasa lalu"
+		}
+	},
+	"week": {
+		"revenue": "Omzet 7 hari per kelompok",
+		"revenueAlt": "Batang bertumpuk omzet harian per kelompok seafood",
+		"revenueDelta": "+8% vs pekan lalu",
+		"pay": "Cara bayar",
+		"payAlt": "Donat komposisi cara bayar",
+		"busy": "Jam sibuk",
+		"busyAlt": "Peta panas jumlah pesanan per hari dan jam",
+		"less": "sepi",
+		"more": "ramai",
+		"top": "Terlaris (kg)",
+		"topAlt": "Peringkat seafood terlaris dalam kilogram",
+		"compare": "Omzet 14 hari",
+		"compareAlt": "Area omzet 14 hari dibanding 14 hari sebelumnya",
+		"compareDelta": "+11%",
+		"now": "14 hari ini",
+		"prev": "14 hari lalu",
+		"fresh": "Kesegaran etalase",
+		"freshAlt": "Jumlah jenis seafood menurut kesegaran"
+	},
+	"stock": {
+		"meta": "{n} jenis di etalase es",
+		"add": "Tambah stok",
+		"filter": "Kesegaran",
+		"filterAll": "Semua kesegaran",
+		"col": {
+			"tag": "Tag",
+			"name": "Jenis",
+			"cat": "Kelompok",
+			"kg": "Stok (kg)",
+			"ons": "Harga/ons",
+			"hours": "Sejak masuk",
+			"state": "Kesegaran",
+			"supplier": "Pemasok"
+		},
+		"tile": {
+			"kg": "Stok per kelompok",
+			"kgAlt": "Batang stok kilogram per kelompok seafood",
+			"fresh": "Segar dan baik",
+			"freshAlt": "Cincin porsi jenis yang segar atau baik",
+			"sellNow": "{n} jual dulu",
+			"low": "{n} jenis menipis",
+			"value": "Nilai stok",
+			"valueAlt": "Garis sebaran nilai stok per jenis"
+		}
+	},
+	"orders": {
+		"meta": "{n} pesanan hari ini",
+		"add": "Pesanan baru",
+		"filter": "Status",
+		"filterAll": "Semua status",
+		"col": {
+			"id": "No.",
+			"customer": "Pelanggan",
+			"table": "Meja",
+			"items": "Pesanan",
+			"grams": "Berat",
+			"method": "Masak",
+			"total": "Total",
+			"status": "Status"
+		},
+		"field": {
+			"fish": "Seafood",
+			"weight": "Berat (gram)"
+		},
+		"tile": {
+			"status": "Status pesanan",
+			"statusAlt": "Batang jumlah pesanan per status",
+			"method": "Cara masak",
+			"methodAlt": "Peringkat cara masak yang dipesan",
+			"value": "Nilai pesanan",
+			"valueAlt": "Garis nilai tiap pesanan"
+		}
+	},
+	"sup": {
+		"meta": "{n} nelayan dan pengepul",
+		"add": "Tambah pemasok",
+		"filter": "Status utang",
+		"filterAll": "Semua status",
+		"noDebt": "Lunas",
+		"col": {
+			"name": "Nama",
+			"kind": "Jenis",
+			"main": "Hasil utama",
+			"buy": "Beli/kg",
+			"next": "Kiriman berikut",
+			"debt": "Utang",
+			"status": "Status",
+			"port": "Pelabuhan",
+			"phone": "Telepon"
+		},
+		"tile": {
+			"debt": "Utang ke pemasok",
+			"late": "{n} jatuh tempo",
+			"debtAlt": "Batang utang terbesar per pemasok",
+			"next": "Kiriman 6 hari ke depan",
+			"nextAlt": "Batang jumlah kiriman per hari",
+			"dayShort": "H+{n}",
+			"paid": "Pemasok lunas",
+			"of": "dari {n} pemasok",
+			"paidAlt": "Cincin porsi pemasok yang sudah lunas"
+		}
+	},
+	"res": {
+		"meta": "{n} reservasi, 10 hari ke depan",
+		"add": "Reservasi baru",
+		"filter": "Status",
+		"filterAll": "Semua status",
+		"noDp": "Belum ada",
+		"col": {
+			"name": "Pemesan",
+			"at": "Jadwal",
+			"pax": "Orang",
+			"pack": "Paket",
+			"table": "Meja",
+			"dp": "Uang muka",
+			"status": "Status",
+			"phone": "WhatsApp"
+		},
+		"field": {
+			"date": "Tanggal",
+			"time": "Jam datang"
+		},
+		"tile": {
+			"guests": "Tamu per hari",
+			"days": "10 hari",
+			"guestsAlt": "Batang jumlah tamu per hari",
+			"confirmed": "Terkonfirmasi",
+			"confirmedAlt": "Cincin reservasi yang sudah pasti",
+			"pending": "{n} menunggu konfirmasi",
+			"dp": "Uang muka masuk",
+			"dpAlt": "Garis uang muka per reservasi"
+		}
+	},
+	"rep": {
+		"meta": "Desember 2026, semua cabang",
+		"add": "Catat susut",
+		"filter": "Kelompok",
+		"filterAll": "Semua kelompok",
+		"field": {
+			"species": "Jenis seafood"
+		},
+		"col": {
+			"name": "Jenis",
+			"cat": "Kelompok",
+			"sold": "Terjual",
+			"waste": "Susut",
+			"wastePct": "Susut %",
+			"revenue": "Omzet",
+			"margin": "Margin"
+		},
+		"tile": {
+			"revenue": "Omzet harian",
+			"revenueDelta": "+11% vs 14 hari lalu",
+			"revenueAlt": "Area omzet harian 14 hari dibanding periode sebelumnya",
+			"waste": "Susut dibuang",
+			"wasteAlt": "Cincin persen susut terhadap total masuk",
+			"marginAlt": "Tiga jenis dengan susut tertinggi"
+		}
+	},
+	"auth": {
+		"tag": "Panel admin",
+		"demo": "Halaman demo: tidak ada data yang dikirim ke server.",
+		"back": "Kembali ke website",
+		"login": {
+			"title": "Masuk dapur",
+			"subtitle": "Untuk pemilik dan staf. Pelanggan cukup membuka website.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk ke panel",
+			"noAccount": "Staf baru?",
+			"register": "Daftar akun staf",
+			"success": "Berhasil masuk."
+		},
+		"register": {
+			"title": "Daftar staf",
+			"subtitle": "Akun dibuat sendiri, lalu diaktifkan pemilik di panel.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya memakai panel ini hanya untuk keperluan usaha.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat, menunggu diaktifkan pemilik."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Masukkan email staf. Tautan pengaturan ulang dikirim ke sana.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Cek email Anda",
+			"sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim."
+		}
+	},
+	"landing": {
+		"nav": {
+			"items": [
+				{
+					"label": "Tangkapan",
+					"href": "#tangkapan"
+				},
+				{
+					"label": "Harga",
+					"href": "#harga"
+				},
+				{
+					"label": "Cerita",
+					"href": "#cerita"
+				},
+				{
+					"label": "Ulasan",
+					"href": "#ulasan"
+				},
+				{
+					"label": "Reservasi",
+					"href": "#reservasi"
+				},
+				{
+					"label": "Tanya",
+					"href": "#tanya"
+				},
+				{
+					"label": "Lokasi",
+					"href": "#lokasi"
+				}
+			],
+			"staff": "Masuk staf",
+			"book": "Reservasi"
+		},
+		"hero": {
+			"kicker": "Buka 10.00 sampai 23.00 · Jl. Kenjeran, Surabaya",
+			"coord": "TAG 017 · 7,25° S · 112,79° E",
+			"l1": "Seafood",
+			"l2": "bakar",
+			"l3": "Cak Rohim.",
+			"lead": "Pilih ikannya di atas es, kami timbang di depan Anda, lalu dibakar di arang batok kelapa. Kenjeran, Surabaya, sejak 2011.",
+			"cta": "Reservasi meja",
+			"cta2": "Lihat harga per ons",
+			"sceneAlt": "Meja baja dilihat dari atas: baki berisi es dan ikan kakap merah dengan tag tangkapan dari kertas"
+		},
+		"catch": {
+			"tag": "TAG 01 · Tangkapan hari ini",
+			"note": "Dari perahu ke es, dari es ke bara",
+			"title": "Yang naik ke etalase pagi ini.",
+			"items": [
+				{
+					"tag": "TAG 017 · KENJERAN · 04:50",
+					"name": "Kakap merah bakar kecap",
+					"price": "Rp 13.500 / ons",
+					"note": "Satu ekor 600 sampai 900 gram. Kulit kering di luar, daging putih yang basah di dalam.",
+					"alt": "Dua ikan kakap bakar di atas piring baja oval"
+				},
+				{
+					"tag": "TAG 022 · BRONDONG · 05:30",
+					"name": "Kepiting bakau saus padang",
+					"price": "Rp 28.000 / ons",
+					"note": "Cangkangnya dibelah, saus dimasak per porsi, bukan dari panci besar.",
+					"alt": "Kepiting saus padang dengan irisan daun bawang"
+				},
+				{
+					"tag": "TAG 009 · KAMAL · 04:10",
+					"name": "Udang dan gurita di atas es",
+					"price": "Rp 11.000 sampai 14.000 / ons",
+					"note": "Disimpan di atas es serut sampai dipilih.",
+					"alt": "Udang, gurita, dan ikan tertata di atas es serut"
+				},
+				{
+					"tag": "TAG 031 · GRESIK · 05:10",
+					"name": "Cumi bakar sambal matah",
+					"price": "Rp 11.000 / ons",
+					"note": "Dibakar sebentar saja supaya tidak alot.",
+					"alt": "Dua potong cumi bakar bergaris arang di atas piring putih"
+				},
+				{
+					"tag": "TAG 003 · PASURUAN · 2X SEMINGGU",
+					"name": "Lobster pasir panggang mentega",
+					"price": "Rp 48.000 / ons",
+					"note": "Datang Kamis dan Sabtu. Habis ya habis.",
+					"alt": "Lobster panggang keju di atas nampan putih"
+				}
+			],
+			"sideTag": "Tidak makan ikan?",
+			"sideText": "Ada ayam bakar bumbu rujak, tahu tempe bakar, dan nasi hangat. Anak kecil dibuatkan ikan tanpa duri."
+		},
+		"price": {
+			"tag": "TAG 02 · Harga per ons",
+			"title": "Satu ons, seratus gram.",
+			"lead": "Harga tertulis per ons. Berat dibacakan saat ditimbang dan dicatat di tag, jadi angka di nota sama dengan yang Anda lihat.",
+			"tabsLabel": "Kelompok menu",
+			"tabs": [
+				{
+					"id": "ikan",
+					"label": "Ikan"
+				},
+				{
+					"id": "udang",
+					"label": "Udang & cumi"
+				},
+				{
+					"id": "kepiting",
+					"label": "Kepiting & lobster"
+				},
+				{
+					"id": "kerang",
+					"label": "Kerang"
+				},
+				{
+					"id": "sides",
+					"label": "Nasi & minum"
+				}
+			],
+			"perOns": "/ons",
+			"free": "Gratis",
+			"included": "Termasuk",
+			"methodsTitle": "Cara masak",
+			"methods": [
+				{
+					"name": "Bakar kecap",
+					"desc": "Kecap manis, bawang putih, sedikit jeruk nipis. Tidak pedas."
+				},
+				{
+					"name": "Saus padang",
+					"desc": "Cabai merah giling, tomat, jahe. Dimasak per porsi."
+				},
+				{
+					"name": "Asam manis",
+					"desc": "Nanas, paprika, saus tomat buatan dapur."
+				},
+				{
+					"name": "Sambal matah",
+					"desc": "Sereh, bawang merah, cabai rawit mentah, minyak panas."
+				}
+			],
+			"sides": [
+				{
+					"name": "Nasi putih",
+					"price": 6000
+				},
+				{
+					"name": "Lalapan dan sambal terasi",
+					"price": 5000
+				},
+				{
+					"name": "Tahu tempe bakar",
+					"price": 8000
+				},
+				{
+					"name": "Kangkung belacan",
+					"price": 14000
+				},
+				{
+					"name": "Es jeruk",
+					"price": 8000
+				},
+				{
+					"name": "Es kelapa muda",
+					"price": 14000
+				},
+				{
+					"name": "Teh tawar hangat",
+					"price": 0
+				}
+			]
+		},
+		"calc": {
+			"tag": "Hitung perkiraan",
+			"fish": "Pilih seafood",
+			"method": "Cara masak",
+			"weight": "Perkiraan berat",
+			"fishCost": "Seafood",
+			"fee": "Bumbu masak",
+			"total": "Perkiraan",
+			"note": "Angka akhir mengikuti timbangan di etalase."
+		},
+		"story": {
+			"tag": "TAG 03 · Cerita bara",
+			"title": "Kenapa ikan ditimbang di depan Anda.",
+			"p1": "Yang Anda bayar adalah beratnya, jadi angkanya harus terlihat. Ikan naik ke timbangan gantung, angkanya dibacakan, lalu ditulis di tag yang kami selipkan di insang. Tag itu ikut ke dapur dan ikut ke meja, supaya ikan Anda tidak tertukar dengan ikan meja sebelah.",
+			"p2": "Arang batok kelapa kami nyalakan jam sembilan pagi. Bara baru dipakai jam sebelas, setelah apinya mati dan tinggal merahnya. Ikan yang dibakar di bara seperti itu kulitnya kering, dagingnya tetap basah.",
+			"scaleAlt": "Timbangan gantung menunjuk {g} gram",
+			"crewTitle": "Yang pegang bara",
+			"crew": [
+				{
+					"name": "Cak Rohim",
+					"role": "Pemilik dan kepala bara",
+					"since": "sejak 2011"
+				},
+				{
+					"name": "Mbak Wulan",
+					"role": "Juru timbang dan kasir",
+					"since": "sejak 2016"
+				},
+				{
+					"name": "Pak Darto",
+					"role": "Bumbu saus padang dan asam manis",
+					"since": "sejak 2013"
+				},
+				{
+					"name": "Mas Teguh",
+					"role": "Memilah ikan di etalase es",
+					"since": "sejak 2020"
+				}
+			],
+			"photoAlt": "Ikan tongkol berjajar di atas papan kayu",
+			"photoTag": "TAG 031 · KENJERAN · 04:50",
+			"photoCap": "Tongkol turun dari perahu jam lima kurang sepuluh. Siang harinya sudah di etalase."
+		},
+		"reviews": {
+			"tag": "TAG 04 · Kata yang sudah makan",
+			"title": "Ulasan pelanggan",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"photoAlt": "Kepiting saus padang di piring keramik bermotif",
+			"items": [
+				{
+					"quote": "Ikannya ditimbang dulu di depan anak saya, dan dia sampai minta ikut mencatat angkanya. Kakap bakarnya tidak kering di dalam.",
+					"who": "Bu Retno W.",
+					"where": "meja 12, Sabtu malam"
+				},
+				{
+					"quote": "Kami bawa 22 orang dari kantor. Lesehan sudah disiapkan, kepitingnya datang sekaligus, bukan satu-satu sampai yang terakhir makan dingin.",
+					"who": "Pak Anton S.",
+					"where": "rombongan kantor, Kamis siang"
+				},
+				{
+					"quote": "Saus padangnya pedas yang jujur, tidak menutupi rasa kepiting. Es kelapa mudanya disajikan di batoknya, dingin sampai habis.",
+					"who": "Mbak Dinda P.",
+					"where": "meja 7, Jumat malam"
+				},
+				{
+					"quote": "Datang jam lima sore, ikannya masih berembun es. Jam enam sudah makan. Pulangnya bawa bungkusan cumi untuk besok.",
+					"who": "Pak Yusuf A.",
+					"where": "meja 3, Minggu sore"
+				},
+				{
+					"quote": "Parkir muat tapi Sabtu malam penuh. Reservasi dulu, jangan nekat. Setelah dapat meja, semuanya tertata.",
+					"who": "Keluarga Santoso",
+					"where": "saung V1, Sabtu malam"
+				}
+			]
+		},
+		"reserve": {
+			"tag": "TAG 05 · Reservasi",
+			"title": "Meja rombongan, delapan sampai empat puluh orang.",
+			"lead": "Lesehan tiga area dan saung VIP. Isi formulir ini, kami konfirmasi lewat WhatsApp dalam satu jam pada jam buka.",
+			"hint": "Gerakkan kursor di panel ini, jejaknya menyala seperti bara.",
+			"name": "Nama pemesan",
+			"phone": "Nomor WhatsApp",
+			"phoneHint": "0812 xxxx xxxx",
+			"pax": "Jumlah orang",
+			"date": "Tanggal",
+			"time": "Jam datang",
+			"pack": "Paket",
+			"packs": [
+				{
+					"value": "keluarga",
+					"label": "Paket keluarga (4 sampai 8 orang)"
+				},
+				{
+					"value": "rombongan",
+					"label": "Paket rombongan (14 orang atau lebih)"
+				},
+				{
+					"value": "vip",
+					"label": "Saung VIP (6 sampai 12 orang)"
+				},
+				{
+					"value": "alacarte",
+					"label": "Pesan sendiri, a la carte"
+				}
+			],
+			"note": "Catatan (alergi, kursi bayi, kue ulang tahun)",
+			"submit": "Kirim reservasi",
+			"demo": "Ini demo: tidak ada pesan yang dikirim.",
+			"err": {
+				"name": "Tulis nama pemesan.",
+				"phone": "Nomor WhatsApp belum benar, contoh 0812 3456 7890.",
+				"date": "Pilih tanggal kedatangan.",
+				"pax": "Jumlah orang antara 1 dan 60."
+			},
+			"toast": "Reservasi demo tercatat.",
+			"okTitle": "Reservasi tercatat",
+			"okText": "Terima kasih, {name}. Meja untuk {pax} orang pada {date} pukul {time} kami catat. Di situs sungguhan, konfirmasi dikirim lewat WhatsApp."
+		},
+		"faq": {
+			"tag": "TAG 06 · Tanya jawab",
+			"title": "Yang sering ditanyakan di meja.",
+			"items": [
+				{
+					"q": "Kenapa harganya per ons?",
+					"a": "Karena tiap ekor berbeda berat. Per ons lebih adil: ikan kecil tidak dibayar semahal ikan besar. Harga akhir sudah tertulis di tag sebelum ikan masuk ke bara."
+				},
+				{
+					"q": "Boleh pilih ikannya sendiri?",
+					"a": "Boleh. Etalase es buka dari 10.00. Tunjuk ikannya, Mbak Wulan menimbang di depan Anda dan membacakan beratnya."
+				},
+				{
+					"q": "Berapa lama menunggu?",
+					"a": "Ikan bakar 25 sampai 35 menit, kepiting sekitar 20 menit, udang dan cumi 15 menit. Sabtu malam bisa lebih lama, kami kabari ke meja."
+				},
+				{
+					"q": "Bisa untuk rombongan atau acara?",
+					"a": "Bisa. Ada tiga area lesehan dan satu saung VIP untuk 6 sampai 12 orang. Untuk rombongan di atas 14 orang kami minta uang muka Rp 25.000 per orang."
+				},
+				{
+					"q": "Bagaimana kalau ada yang alergi kerang atau udang?",
+					"a": "Sebutkan sebelum ikan dibakar. Pesanan Anda kami bakar di jeruji yang dibersihkan lebih dulu, dan bumbunya dibuat terpisah."
+				},
+				{
+					"q": "Bisa dibungkus bawa pulang?",
+					"a": "Bisa, dibungkus selagi panas. Bakar kecap paling enak dimakan dalam satu jam. Saus padang lebih tahan sampai rumah."
+				}
+			]
+		},
+		"where": {
+			"tag": "TAG 07 · Lokasi",
+			"title": "Cari bau arang di Jl. Kenjeran.",
+			"address": "Jl. Kenjeran No. 88, Bulak, Surabaya 60124",
+			"hoursTitle": "Jam buka",
+			"hours": [
+				{
+					"d": "Senin sampai Kamis",
+					"t": "10.00 sampai 22.00"
+				},
+				{
+					"d": "Jumat sampai Minggu",
+					"t": "10.00 sampai 23.00"
+				},
+				{
+					"d": "Etalase es buka",
+					"t": "10.00"
+				},
+				{
+					"d": "Bara siap dipakai",
+					"t": "11.00"
+				}
+			],
+			"parking": "Parkir mobil muat 18 kendaraan, motor di sisi kiri. Sabtu malam sebaiknya datang sebelum 18.30.",
+			"call": "Telepon",
+			"copy": "Salin alamat",
+			"copied": "Alamat disalin.",
+			"mapAlt": "Peta sederhana Jl. Kenjeran dan lokasi rumah makan dekat pantai"
+		},
+		"footer": {
+			"tagline": "Seafood bakar arang batok, sejak 2011.",
+			"visit": "Datang ke",
+			"social": "Instagram dan TikTok: @cakrohim.bakar",
+			"open": "Jam buka",
+			"hours": "Sen sampai Kam 10.00 sampai 22.00 / Jum sampai Min 10.00 sampai 23.00",
+			"credit": "Template oleh SumberDev"
+		}
+	},
+	"unit": {
+		"kg": "kg"
+	}
+}
